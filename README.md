@@ -1,53 +1,58 @@
-<sub><strong>MINHLAB</strong> &nbsp; / &nbsp; HO CHI MINH CITY, VN &nbsp; · &nbsp; UTC+7</sub>
+<a href="https://minhlab.ai.vn/"><img src="https://raw.githubusercontent.com/nhminh107/nhminh107/main/assets/minhlab.svg" width="100%" alt="Ngô Hoàng Minh — AI Engineering, NLP and Information Retrieval"></a>
 
-# Ngô Hoàng Minh
-
-I study **Computer Science at HCMUS, VNU-HCM**. I build search systems for Vietnamese text and video, and I’m exploring how AI agents decide when to retry a search or switch tools.
-
-**[View my résumé ↗](https://drive.google.com/file/d/1N0wOy0YxVS6_Q3aCndHG0h34gDbkM0_f/view?usp=sharing)** &nbsp; · &nbsp; [Portfolio](https://minhlab.ai.vn/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/nhminh107/) &nbsp; · &nbsp; [Hugging Face](https://huggingface.co/nhminh107) &nbsp; · &nbsp; [Blog](https://minhlab.ai.vn/blog) &nbsp; · &nbsp; [Facebook](https://www.facebook.com/iamMinh107/)
-
-## Selected projects
-
-**[VietRAG-Embed](https://minhlab.ai.vn/projects/vietrag-embed)** &nbsp; <sub>VIETNAMESE SEARCH</sub>  
-I fine-tuned `multilingual-e5-base` on **937,686 Vietnamese search examples** to retrieve passages by meaning.  
-[Model](https://huggingface.co/nhminh107/VietRAG-Embed) · [Dataset](https://huggingface.co/datasets/nhminh107/VietEmbed-RAG-Science) · [Code](https://github.com/nhminh107/VietRAG-Embed-E5-Base)
-
-**[ScamShield](https://minhlab.ai.vn/projects#scamshield)** &nbsp; <sub>DOCUMENT AI</sub>  
-ScamShield reads financial documents, flags signs of fraud and explains how the risks relate to the reader’s cash flow.
-
-**[Qwen3-8B × ViBioMIR](https://minhlab.ai.vn/projects/qwen3-vibiomir)** &nbsp; <sub>MODEL EVALUATION</sub>  
-After 51 minutes of fine-tuning on two T4 GPUs, the model got **202 more ViMedNLI questions right** overall. On questions with insufficient evidence, correct answers fell by 31.
-
-**[HCMC AI Challenge](https://minhlab.ai.vn/projects/hcmc-ai-challenge)** &nbsp; <sub>VIDEO RETRIEVAL</sub>  
-Our team built an offline pipeline that prepares video for search so users can find a specific moment in a recording.  
-[Code](https://github.com/nhminh107/4US-1F-AIC-HCMC)
-
-[All projects →](https://minhlab.ai.vn/projects)
-
-## Tools I use
-
-<!-- Devicon (MIT) -->
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" alt="Python" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/huggingface/huggingface-original.svg" alt="Hugging Face" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/opencv/opencv-original.svg" alt="OpenCV" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/elasticsearch/elasticsearch-original.svg" alt="Elasticsearch" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" alt="React" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/typescript/typescript-original.svg" alt="TypeScript" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg" alt="Docker" width="30" height="30" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/linux/linux-original.svg" alt="Linux" width="30" height="30" />
+<p align="center">
+  <strong><a href="https://drive.google.com/file/d/1N0wOy0YxVS6_Q3aCndHG0h34gDbkM0_f/view?usp=sharing">View my résumé ↗</a></strong> &nbsp; · &nbsp;
+  <a href="https://minhlab.ai.vn/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/nhminh107/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://huggingface.co/nhminh107">Hugging Face</a> &nbsp; · &nbsp;
+  <a href="https://minhlab.ai.vn/blog">Blog</a>
 </p>
+
+I’m a **Computer Science student at HCMUS, VNU-HCM**. I build systems that help people find the right passage in a document or the right moment in a video.
+
+## Tech Stack
+
+<table width="100%">
+  <tr><td width="29%"><strong>Languages</strong></td><td width="71%">Python · C++ · SQL</td></tr>
+  <tr><td width="29%"><strong>Machine Learning</strong></td><td width="71%">PyTorch · scikit-learn · NumPy · pandas</td></tr>
+  <tr><td width="29%"><strong>NLP &amp; Generative AI</strong></td><td width="71%">Hugging Face Transformers · Sentence Transformers · LangChain · RAG</td></tr>
+  <tr><td width="29%"><strong>Computer Vision</strong></td><td width="71%">OpenCV · YOLO · CLIP</td></tr>
+  <tr><td width="29%"><strong>Databases &amp; Search</strong></td><td width="71%">PostgreSQL · Elasticsearch · Qdrant · Firebase</td></tr>
+  <tr><td width="29%"><strong>Backend &amp; DevOps</strong></td><td width="71%">FastAPI · Docker · Git · GitHub Actions · CI/CD · Linux</td></tr>
+</table>
+
+## Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://minhlab.ai.vn/projects#scamshield">ScamShield</a></strong><br>
+      <sub>Financial risk analysis</sub>
+      <p>Built a LangChain assistant that routes financial questions to analysis tools and saves conversations in Firebase.</p>
+      <a href="https://scamshield.minhlab.ai.vn/">Live app ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://minhlab.ai.vn/projects#sbtc">SBTC</a></strong><br>
+      <sub>Multilingual medical search</sub>
+      <p>Combined vector search and BM25 across 4.94 million passages. Document Recall@10 reached <strong>82%</strong> on 100 queries.</p>
+      <a href="https://minhlab.ai.vn/projects#sbtc">Results ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://minhlab.ai.vn/projects/vietrag-embed">VietRAG-Embed</a></strong><br>
+      <sub>Vietnamese text embeddings</sub>
+      <p>Fine-tuned multilingual-e5-base on 937,686 examples. The model scored <strong>0.8907 MRR@10</strong> on 4,599 held-out mMARCO-VI queries.</p>
+      <a href="https://github.com/nhminh107/VietRAG-Embed-E5-Base">Code</a> · <a href="https://huggingface.co/nhminh107/VietRAG-Embed">Model</a> · <a href="https://huggingface.co/datasets/nhminh107/VietEmbed-RAG-Science">Dataset</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://minhlab.ai.vn/projects/hcmc-ai-challenge">HCMC AI Challenge</a></strong><br>
+      <sub>Multimodal video retrieval</sub>
+      <p>Processed <strong>300+ hours</strong> of video and built FAISS indexes to locate scenes using visual features, on-screen text and speech transcripts.</p>
+      <a href="https://github.com/nhminh107/4US-1F-AIC-HCMC">Code ↗</a>
+    </td>
+  </tr>
+</table>
 
 ## GitHub & LeetCode
 
