@@ -27,7 +27,7 @@ I’m a **Computer Science student at HCMUS, VNU-HCM**. I build systems that hel
     </td></tr>
   <tr><td width="29%"><strong>NLP &amp; Generative AI</strong></td><td width="71%">
       <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/huggingface/huggingface-original.svg" width="22" height="22" align="absmiddle" alt="" title="Hugging Face Transformers">&nbsp;Hugging&nbsp;Face&nbsp;Transformers &nbsp;
-      <img src="https://www.sbert.net/_static/logo.png" width="22" height="22" align="absmiddle" alt="" title="Sentence Transformers">&nbsp;Sentence&nbsp;Transformers &nbsp;
+      <img src="https://www.sbert.net/_static/logo.png" width="22" height="22" align="absmiddle" alt="" title="Sentence Transformers">&nbsp;Sentence&nbsp;Transformers<br>
       <img src="https://api.iconify.design/simple-icons/langchain.svg?color=%2324a999" width="22" height="22" align="absmiddle" alt="" title="LangChain">&nbsp;LangChain &nbsp;
       <img src="https://api.iconify.design/mdi/file-search-outline.svg?color=%23806cdb" width="22" height="22" align="absmiddle" alt="" title="RAG">&nbsp;RAG
     </td></tr>
@@ -38,14 +38,14 @@ I’m a **Computer Science student at HCMUS, VNU-HCM**. I build systems that hel
     </td></tr>
   <tr><td width="29%"><strong>Databases &amp; Search</strong></td><td width="71%">
       <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg" width="22" height="22" align="absmiddle" alt="" title="PostgreSQL">&nbsp;PostgreSQL &nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/elasticsearch/elasticsearch-original.svg" width="22" height="22" align="absmiddle" alt="" title="Elasticsearch">&nbsp;Elasticsearch &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/elasticsearch/elasticsearch-original.svg" width="22" height="22" align="absmiddle" alt="" title="Elasticsearch">&nbsp;Elasticsearch<br>
       <img src="https://api.iconify.design/logos/qdrant-icon.svg" width="22" height="22" align="absmiddle" alt="" title="Qdrant">&nbsp;Qdrant &nbsp;
       <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/firebase/firebase-original.svg" width="22" height="22" align="absmiddle" alt="" title="Firebase">&nbsp;Firebase
     </td></tr>
   <tr><td width="29%"><strong>Backend &amp; DevOps</strong></td><td width="71%">
       <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/fastapi/fastapi-original.svg" width="22" height="22" align="absmiddle" alt="" title="FastAPI">&nbsp;FastAPI &nbsp;
       <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg" width="22" height="22" align="absmiddle" alt="" title="Docker">&nbsp;Docker &nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="22" height="22" align="absmiddle" alt="" title="Git">&nbsp;Git &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="22" height="22" align="absmiddle" alt="" title="Git">&nbsp;Git<br>
       <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/githubactions/githubactions-original.svg" width="22" height="22" align="absmiddle" alt="" title="GitHub Actions">&nbsp;GitHub&nbsp;Actions &nbsp;
       <img src="https://api.iconify.design/mdi/infinity.svg?color=%232b98e1" width="22" height="22" align="absmiddle" alt="" title="CI/CD">&nbsp;CI/CD &nbsp;
       <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/linux/linux-original.svg" width="22" height="22" align="absmiddle" alt="" title="Linux">&nbsp;Linux
