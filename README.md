@@ -27,8 +27,8 @@ I’m a **Computer Science student at HCMUS, VNU-HCM**. I build systems that hel
     </td></tr>
   <tr><td width="29%"><strong>NLP &amp; Generative AI</strong></td><td width="71%">
       <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/huggingface/huggingface-original.svg" width="22" height="22" align="absmiddle" alt="" title="Hugging Face Transformers">&nbsp;Hugging&nbsp;Face&nbsp;Transformers &nbsp;
-      <img src="https://www.sbert.net/_static/logo.png" width="22" height="22" align="absmiddle" alt="" title="Sentence Transformers">&nbsp;Sentence&nbsp;Transformers<br>
-      <img src="https://api.iconify.design/simple-icons/langchain.svg?color=%2324a999" width="22" height="22" align="absmiddle" alt="" title="LangChain">&nbsp;LangChain &nbsp;
+      <img src="https://api.iconify.design/simple-icons/langchain.svg?color=%2324a999" width="22" height="22" align="absmiddle" alt="" title="LangChain">&nbsp;LangChain<br>
+      <img src="https://www.sbert.net/_static/logo.png" width="22" height="22" align="absmiddle" alt="" title="Sentence Transformers">&nbsp;Sentence&nbsp;Transformers &nbsp;
       <img src="https://api.iconify.design/mdi/file-search-outline.svg?color=%23806cdb" width="22" height="22" align="absmiddle" alt="" title="RAG">&nbsp;RAG
     </td></tr>
   <tr><td width="29%"><strong>Computer Vision</strong></td><td width="71%">
